@@ -110,7 +110,7 @@ export default function OrdersPage() {
       <h1 className="text-2xl font-bold">Orders</h1>
       {/* // Überschrift für die Bestellseite */}
 
-      <section className="rounded-xl bg-white p-4 shadow">
+      <section className="rounded-xl bg-white p-4 shadow text-slate-900">
         {/* // Sektion für das Formular zum Anlegen einer neuen Bestellung */}
 
         <h2 className="mb-3 text-lg font-semibold">Create New Order</h2>
@@ -137,7 +137,7 @@ export default function OrdersPage() {
 
           <div>
             {/* // Wrapper für die Produktliste im Formular */}
-            <p className="mb-2 text-sm font-medium">Select Products</p>
+            <p className="mb-2 text-sm font-medium text-slate-900">Select Products</p>
             {/* // Beschriftung für den Produkt-Auswahlliste */}
             <div className="max-h-64 space-y-2 overflow-y-auto rounded-md border border-slate-200 p-2">
               {/* // Scrollbare Box mit Rahmen, die alle auswählbaren Produkte enthält */}
@@ -199,7 +199,7 @@ export default function OrdersPage() {
         </form>
       </section>
 
-      <section className="rounded-xl bg-white p-4 shadow">
+      <section className="rounded-xl bg-white p-4 shadow text-slate-900">
         {/* // Sektion für die Liste der vorhandenen Bestellungen */}
 
         <div className="mb-3 flex items-center justify-between">

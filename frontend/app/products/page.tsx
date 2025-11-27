@@ -103,16 +103,16 @@ export default function ProductsPage() {
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 ">
       {/* // Wrapper div mit Abstand zwischen den Elementen */}
 
       <h1 className="text-2xl font-bold">Products</h1>
       {/* // Überschrift für die Seite */}
 
-      <section className="rounded-xl bg-white p-4 shadow">
+      <section className="rounded-xl bg-white p-4 shadow text-slate-900">
         {/* // Sektion für das Formular, mit weißem Hintergrund, abgerundeten Ecken und Schatten */}
 
-        <h2 className="mb-3 text-lg font-semibold">Create New Product</h2>
+        <h2 className="mb-3 text-lg font-semibold text-slate-900">Create New Product</h2>
         {/* // Überschrift für den Formularbereich */}
 
         {errorMessage && (
@@ -206,7 +206,7 @@ export default function ProductsPage() {
         </form>
       </section>
 
-      <section className="rounded-xl bg-white p-4 shadow">
+      <section className="rounded-xl bg-white p-4 shadow text-slate-900">
         {/* // Sektion für die Liste der Produkte mit weißem Hintergrund und Schatten */}
         <div className="mb-3 flex items-center justify-between">
           {/* // Kopfzeile der Sektion mit Titel und Reload Button */}
